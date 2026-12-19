@@ -4,7 +4,7 @@
   [**`git status`**](https://www.google.com)
 
 ---
-2`🔒willgetstatus`[**canva.site/design**](https://designediting.my.canva.site/design)
+**2.0 🔒willgetstatus**[**canva.site/design**](https://designediting.my.canva.site/design)
 
 ---
 [**`git status`**](www.microsoft.com) 
