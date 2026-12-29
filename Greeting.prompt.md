@@ -7,4 +7,4 @@ messages:
 model: openai/gpt-4o
 
 
-## [**`Google Apps`**](https://play.google.com/store/apps/details?id=com.nbaimd.gametime.nba2011)
+## [**`Google Apps`**](https://play.google.com/store/apps/details?id=)
