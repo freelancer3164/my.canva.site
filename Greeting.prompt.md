@@ -9,8 +9,9 @@ model: openai/gpt-4o
 
 ## [**`Google Apps`**](https://play.google.com/store/apps/) 
 >
->>**` Mga Sikat na Apps:`**
->>> Facebook
->>> Messenger
->>> Instagram
->>> 
+**` Mga Sikat na Apps:`**
+> Facebook -- *******May rating 12+********
+> Messenger
+> Instagram
+>
+
