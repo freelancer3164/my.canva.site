@@ -11,6 +11,8 @@ model: openai/gpt-4o
 >
 **` Mga Sikat na Apps:`**
 > Facebook -- *******May rating 12+********
+Version 591.0.61.56
+Kinakailangang OS Android 11 of mas bago
 > Messenger
 > Instagram
 >
