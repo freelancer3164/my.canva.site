@@ -14,7 +14,7 @@ model: openai/gpt-4o
 Version 591.0.61.56
 Kinakailangang OS Android 11 o mas bago
 
-> Messenger ---*******May rating 12+*****
+> Messenger ---*******May rating 12+***** Version 592.0.0.43.104
 Walang bayad na Group video chat--video call voice call at text messaging
 
 > Instagram ---*******May rating 12+*****  Version 461.0.0.0.0 Gumawa ng larawan , magbahagi ng kwento at reel sa mga kaibigan
