@@ -17,7 +17,7 @@ Kinakailangang OS Android 11 o mas bago
 > Messenger ---*******May rating 12+*****
 Walang bayad na Group video chat--video call voice call at text messaging
 
-> Instagram ---*******May rating 12+***** Gumawa ng larawan , magbahagi ng kwento at reel sa mga kaibigan
+> Instagram ---*******May rating 12+*****  Version 461.0.0.0.0 Gumawa ng larawan , magbahagi ng kwento at reel sa mga kaibigan
 
 >
 
