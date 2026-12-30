@@ -12,10 +12,10 @@ model: openai/gpt-4o
 **` Mga Sikat na Apps:`**
 > Facebook --- *******May rating 12+********
 Version 591.0.61.56
-Kinakailangang OS Android 11 of mas bago
+Kinakailangang OS Android 11 o mas bago
 
 > Messenger ---*******May rating 12+*****
-Walang bayad na Group video chat--video call voice call at text messenging
+Walang bayad na Group video chat--video call voice call at text messaging
 > Instagram
 
 >
